@@ -1,4 +1,4 @@
-# Welcome to the MvvmForms wiki!
+# Welcome to the MvvmForms Wiki!
 
 On this page, over the months to come, our plan is to provide a series of step-by-step guides to get your migration from your current Windows Forms Code-behind project to the new MvvmForms paradigm going in no time. For now, this first page is the guide how to get started with MvvmForms.
 
