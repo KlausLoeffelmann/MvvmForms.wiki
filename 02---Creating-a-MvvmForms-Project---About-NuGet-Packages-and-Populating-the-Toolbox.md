@@ -39,7 +39,7 @@ ourselves:
     Solution-Explorer, pick Properties and wait until you see this
     dialog:
 
-![](media/image1.png)
+
 
 **Fig. 1:** Changing the Framework Version of your Windows Forms App to
 at least 4.5.1 is essential for MvvmForms to work
@@ -50,7 +50,7 @@ at least 4.5.1 is essential for MvvmForms to work
     for MvvmForms. You should see about the same what you can see in the
     screenshot below.
 
-![](media/image2.png)
+![](https://github.com/ActiveDevException/MvvmForms/blob/master/media/image2.png)
 
 **Fig. 2:** Finding the MvvmForms NuGet Package
 
