@@ -2,6 +2,8 @@
 
 On this page, over the months to come, our plan is to provide a series of step-by-step guides to get your migration from your current Windows Forms Code-behind project to the new MvvmForms paradigm going in no time. For now, this first page is the guide how to get started with MvvmForms.
 
+![](https://github.com/ActiveDevException/MvvmForms/blob/master/Media/2015-06-26%2015_34_40-TitlePlaceholder.png)
+
 Before you start with MvvmForms, you should familiarize yourself with the basic knowledge of the Mvvm-Pattern, first. Most of all, you should know about how to implement a ViewModel, what the INotifyPropertyChanged interface is for, how you could use classes like BindableBase or MvvmBase in the MvvmFormsBase NuGet to simplify the effort of creating ViewModel classes, and - for that to end - how to deal with NuGet-Packages and Portable Class Libraries. 
 
 If your familiar with all that - you're all set! You could then also jump to the chapter [MvvmForm's MvvmManager Component in Action](https://github.com/ActiveDevException/MvvmForms/wiki/03.4-MvvmForm's-MvvmManager-Component-in-action), to concentrate on how to apply Mvvm with Windows Forms and ActiveDevelop's MvvmForms library.
