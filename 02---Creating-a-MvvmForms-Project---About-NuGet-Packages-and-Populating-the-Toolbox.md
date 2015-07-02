@@ -40,6 +40,7 @@ ourselves:
     dialog:
 
 ![](https://github.com/ActiveDevException/MvvmForms/blob/master/Media/2015-06-08%2010_30_47-SwitchToNET451.png)
+
 **Fig. 1:** Changing the Framework Version of your Windows Forms App to
 at least 4.5.1 is essential for MvvmForms to work
 
@@ -50,6 +51,7 @@ at least 4.5.1 is essential for MvvmForms to work
     screenshot below.
 
 ![](https://github.com/ActiveDevException/MvvmForms/blob/master/Media/2015-06-08%2010_15_30-MvvmCalculator%20-%20NuGetPackAdd.png)
+
 **Fig. 2:** Finding the MvvmForms NuGet Package
 
 1.  Click on ***Install***. In the Package Manager Console Window, you
@@ -59,6 +61,7 @@ at least 4.5.1 is essential for MvvmForms to work
     worked:
 
 ![](https://github.com/ActiveDevException/MvvmForms/blob/master/Media/2015-06-08%2018_09_32-MvvmCalculatorAddedReferences.png)
+
 **Fig. 3:** Check, if the references have been added
 
 1.  And now: Build the solution. I know – actually there is nothing the
@@ -79,6 +82,7 @@ come together exactly in the place where we need them.
     you preferably call MvvmForms:
 
 ![](https://github.com/ActiveDevException/MvvmForms/blob/master/Media/2015-06-08%2010_20_23-MvvmCalculator%20-%20NameToolboxTab.png)
+
 **Fig. 4:** Adding a new tab to the toolbox.
 
 1.  And now comes the magic moment: Show all files of your project by
@@ -92,6 +96,7 @@ come together exactly in the place where we need them.
     see something like this:
 
 ![](https://github.com/ActiveDevException/MvvmForms/blob/master/Media/2015-06-03%2018_31_48%20-%20Toolbox_in_VS2013.png)
+
 **Fig. 5:** MvvmForms controls in the toolbox after dragging the DLL to the toolbox tab
 
 Do you see the same toolbox configuration? Great! You can start using
